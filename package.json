@@ -1,0 +1,35 @@
+{
+  "name": "@mazhu/jsontool",
+  "version": "1.0.0",
+  "description": "Powerful JSON processing CLI: format, validate, minify, query, diff, CSV conversion. Zero dependencies.",
+  "main": "lib/index.js",
+  "bin": {
+    "jsontool": "bin/jsontool.js"
+  },
+  "keywords": [
+    "json",
+    "format",
+    "validate",
+    "minify",
+    "jsonpath",
+    "diff",
+    "csv",
+    "cli",
+    "tool"
+  ],
+  "author": "迈克王 <mike@mazhu.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/jsontool.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ]
+}
